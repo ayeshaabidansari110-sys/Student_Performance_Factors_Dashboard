@@ -2,18 +2,7 @@
 # 📊 Student Performance Factors
 ### Exploratory Data Analysis (EDA) Project
 
-<p align="center">
-  **Exploring the Patterns Behind Student Academic Performance**
-</p>
-
-<p align="center">
-  ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-  ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-purple?logo=pandas)
-  ![NumPy](https://img.shields.io/badge/NumPy-Analysis-blue?logo=numpy)
-  ![Project](https://img.shields.io/badge/Project-EDA-brown)
-</p>
-
----
+ 
 
 ## 🌟 About The Project
 
